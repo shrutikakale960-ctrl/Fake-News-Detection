@@ -38,3 +38,9 @@ python -m streamlit run app.py
 This application provides predictions based on
 training data. It does not independently verify
 the authenticity of news articles.
+## Live Demo
+
+Try the application here:
+
+[Fake News Detection Website](https://fake-news-detection-rsy49iu6fe2lvkbxfqyrtd.streamlit.app/
+)
